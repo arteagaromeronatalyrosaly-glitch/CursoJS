@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Eventos de Scroll - Nivel 1</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            height: 2000px;
+            background: linear-gradient(to bottom, #f4f4f9, #dcdcdc);
+        }
+
+        .contenido {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            line-height: 1.7;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        #btn-arriba {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            transition: opacity 0.3s, transform 0.3s;
+        }
+
+        #btn-arriba:hover {
+            background-color: #0056b3;
+            transform: scale(1.1);
+        }
+
+        .oculto {
+            opacity: 0;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenido">
+        <h2>El Sistema Solar</h2>
+
+        <p>
+            El Sistema Solar es el conjunto de cuerpos celestes que se encuentran
+            bajo la influencia gravitacional del Sol, una estrella ubicada en uno
+            de los brazos espirales de la galaxia Vía Láctea. Se estima que se
+            formó hace aproximadamente 4 600 millones de años a partir de una
+            gran nube de gas y polvo interestelar. Con el paso del tiempo, la
+            gravedad provocó que esta nube se comprimiera, dando origen al Sol en
+            el centro y a los demás cuerpos celestes que orbitan a su alrededor.
+
+            El Sol es la estrella principal del Sistema Solar y representa
+            aproximadamente el 99 % de toda la masa del sistema. Gracias a su
+            enorme fuerza gravitacional mantiene a los planetas, satélites,
+            asteroides y cometas girando en órbitas estables. Además, el Sol
+            proporciona la energía necesaria para la vida en la Tierra mediante la
+            luz y el calor que emite constantemente.
+
+            El Sistema Solar está formado por ocho planetas: Mercurio, Venus,
+            Tierra, Marte, Júpiter, Saturno, Urano y Neptuno. Los cuatro primeros
+            son planetas rocosos, mientras que los cuatro últimos son gigantes
+            gaseosos o helados. Cada planeta posee características únicas en
+            cuanto a tamaño, temperatura, atmósfera y composición.
+
+            Mercurio es el planeta más cercano al Sol y también el más pequeño.
+            Venus es conocido por sus altas temperaturas debido al intenso efecto
+            invernadero de su atmósfera. La Tierra es el único planeta conocido
+            que alberga vida, gracias a la presencia de agua líquida y una
+            atmósfera adecuada. Marte, llamado el planeta rojo, ha sido objeto de
+            numerosas investigaciones debido a la posibilidad de que haya existido
+            agua en su superficie.
+
+            Júpiter es el planeta más grande del Sistema Solar y posee una enorme
+            tormenta conocida como la Gran Mancha Roja. Saturno destaca por sus
+            impresionantes anillos formados por partículas de hielo y roca.
+            Urano gira prácticamente acostado debido a la inclinación de su eje,
+            mientras que Neptuno presenta algunos de los vientos más rápidos
+            registrados en el Sistema Solar.
+
+            Además de los planetas principales, existen los planetas enanos como
+            Plutón, Ceres, Eris, Haumea y Makemake. Estos cuerpos comparten
+            algunas características con los planetas, pero no han logrado limpiar
+            completamente su órbita de otros objetos.
+
+            La Luna es el satélite natural de la Tierra y es uno de los objetos
+            más estudiados por la humanidad. Otros planetas también poseen
+            satélites; por ejemplo, Júpiter tiene más de 90 lunas conocidas y
+            Saturno cuenta con decenas de ellas.
+
+            Entre Marte y Júpiter se encuentra el cinturón de asteroides, una
+            región que contiene millones de cuerpos rocosos de distintos tamaños.
+            Algunos asteroides tienen apenas unos metros de diámetro, mientras
+            que otros alcanzan cientos de kilómetros.
+
+            Los cometas son cuerpos compuestos por hielo, polvo y roca que
+            recorren órbitas muy alargadas alrededor del Sol. Cuando se acercan a
+            nuestra estrella, el calor provoca la formación de una cola brillante
+            que puede observarse desde la Tierra. Muchos cometas tardan cientos o
+            incluso miles de años en completar una sola vuelta alrededor del Sol.
+
+            Más allá de la órbita de Neptuno se encuentra el cinturón de Kuiper,
+            una región que contiene numerosos cuerpos helados y varios planetas
+            enanos. A una distancia todavía mayor se encuentra la nube de Oort,
+            una enorme región teórica que podría contener miles de millones de
+            cometas.
+
+            El estudio del Sistema Solar ha avanzado gracias a la exploración
+            espacial. Sondas, telescopios y vehículos robóticos han permitido
+            obtener información detallada sobre diversos planetas y lunas. Las
+            misiones espaciales han fotografiado superficies, analizado
+            atmósferas y descubierto fenómenos sorprendentes.
+
+            La carrera espacial comenzó durante el siglo XX y permitió grandes
+            avances científicos. El ser humano llegó a la Luna en 1969 y desde
+            entonces numerosas agencias espaciales han enviado misiones a Marte,
+            Júpiter, Saturno y otros cuerpos celestes.
+
+            Los telescopios modernos continúan descubriendo nuevos objetos y
+            ayudando a comprender cómo se originó nuestro Sistema Solar. El
+            estudio de otros sistemas planetarios también permite comparar su
+            formación con la del nuestro.
+
+            El Sistema Solar sigue siendo objeto de investigación científica.
+            Los astrónomos buscan comprender el origen de los planetas, la
+            posibilidad de vida en otros mundos y los fenómenos que ocurren en el
+            espacio profundo. Cada nuevo descubrimiento contribuye a ampliar el
+            conocimiento humano sobre el universo y nuestro lugar dentro de él.
+        </p>
+    </div>
+
+    <button id="btn-arriba" class="oculto">
+        ↑
+    </button>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
